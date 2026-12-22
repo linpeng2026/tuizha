@@ -1,0 +1,61 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "推闸吧",
+  "version": "6.1.0",
+  "identifier": "com.tuizha.simulator",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "推闸吧 Pro · 电工接线模拟器",
+        "width": 1500,
+        "height": 960,
+        "minWidth": 1200,
+        "minHeight": 760,
+        "center": true,
+        "resizable": true,
+        "fullscreen": false,
+        "maximized": false,
+        "decorations": true,
+        "dragDropEnabled": false,
+        "zoomHotkeysEnabled": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "推闸吧",
+    "copyright": "© 2026 推闸吧",
+    "category": "Education",
+    "shortDescription": "推闸吧 Pro · 电工接线模拟器",
+    "longDescription": "会真算电流的电工接线模拟器：场景化配电 / 弱电接线、设备配置、数字万用表和故障仿真。",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "embedBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "languages": ["SimpChinese"],
+        "displayLanguageSelector": false,
+        "installMode": "currentUser",
+        "compression": "lzma",
+        "installerIcon": "icons/icon.ico",
+        "startMenuFolder": "推闸吧"
+      }
+    }
+  }
+}

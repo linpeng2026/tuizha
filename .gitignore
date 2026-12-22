@@ -1,0 +1,23 @@
+# 依赖与构建产物
+node_modules/
+dist/
+release/
+src-tauri/target/
+src-tauri/gen/
+
+# 本地旧版备份 / 草稿（不随仓库发布）
+index-scene.html
+_mdi.js
+
+# 环境与密钥（切勿提交）
+.env
+.env.*
+*.pem
+*.key
+
+# 编辑器与本机杂项
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

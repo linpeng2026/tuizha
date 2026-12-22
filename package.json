@@ -1,0 +1,17 @@
+{
+  "name": "tuizha",
+  "private": true,
+  "version": "6.1.0",
+  "description": "推闸吧 · 电工接线模拟器（Tauri 桌面版）",
+  "license": "MIT",
+  "scripts": {
+    "sync": "node scripts/sync-dist.mjs",
+    "tauri": "tauri",
+    "dev": "npm run sync && tauri dev",
+    "build": "npm run sync && tauri build",
+    "portable": "node scripts/copy-portable.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
