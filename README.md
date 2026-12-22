@@ -872,12 +872,12 @@ PSU1-BAT−  → BAT1 −
 
 ### 直接使用（不需要装任何东西）
 
-Windows 安装包与绿色便携版发布在 [Releases](../../releases) 页面（v6.1.0 附 `推闸吧_6.1.0_x64-setup.exe` 与 `推闸吧-6.1.0-便携版-win64.zip`）；本地构建时产物输出到 `release/` 目录（该目录为构建输出，不纳入 Git 仓库）：
+Windows 安装包与绿色便携版发布在 [Releases](../../releases) 页面（v6.1.0 附 `Tuizha_6.1.0_x64-setup.exe` 与 `Tuizha-6.1.0-portable-win64.zip`，附件用 ASCII 文件名便于各平台下载）；本地构建时产物输出到 `release/` 目录（该目录为构建输出，不纳入 Git 仓库）：
 
 | 文件 | 大小 | 说明 |
 |---|---|---|
-| `推闸吧_6.1.0_x64-setup.exe`（Releases 附件 / 本地 `release/`） | 约 3.6 MB | **安装版**：中文 NSIS 安装向导，按当前用户安装到 `%LOCALAPPDATA%\推闸吧`（不需要管理员），创建开始菜单「推闸吧」快捷方式，可在「应用和功能」里卸载；自带 WebView2 安装引导（系统缺运行时才联网装） |
-| `推闸吧-6.1.0-便携版-win64.zip`（Releases 附件 / 本地 `release/`） | 约 1.9 MB | **绿色版压缩包**：解压后是 `推闸吧.exe` + `WebView2Loader.dll` 两个文件，放任意文件夹双击 `推闸吧.exe` 即用；依赖系统自带的 WebView2 运行时（Win10 1809+ / Win11 默认都有） |
+| `Tuizha_6.1.0_x64-setup.exe`（Releases 附件；本地对应 `release/推闸吧_6.1.0_x64-setup.exe`） | 约 3.6 MB | **安装版**：中文 NSIS 安装向导，按当前用户安装到 `%LOCALAPPDATA%\推闸吧`（不需要管理员），创建开始菜单「推闸吧」快捷方式，可在「应用和功能」里卸载；自带 WebView2 安装引导（系统缺运行时才联网装） |
+| `Tuizha-6.1.0-portable-win64.zip`（Releases 附件；本地对应 `release/推闸吧-6.1.0-便携版-win64.zip`） | 约 1.9 MB | **绿色版压缩包**：解压后是 `推闸吧.exe` + `WebView2Loader.dll` 两个文件，放任意文件夹双击 `推闸吧.exe` 即用；依赖系统自带的 WebView2 运行时（Win10 1809+ / Win11 默认都有） |
 | `release/推闸吧-便携版/`（仅本地构建输出） | — | 上面压缩包解开的目录版（`推闸吧.exe` + `WebView2Loader.dll`），拷到 U 盘直接运行 |
 
 > - **便携版不能只单独拷走 exe**：Tauri v2 的 exe 运行时需要同目录的 `WebView2Loader.dll`，请整个文件夹（或 zip）一起拷。
@@ -938,7 +938,7 @@ release/                   本地构建好的安装版 + 便携版（构建输�
 - [`src-tauri/`](src-tauri/) [`scripts/`](scripts/) [`package.json`](package.json) [`package-lock.json`](package-lock.json) — Tauri v2（Rust）桌面版工程与同步 / 打包脚本
 - [`docs/screenshots/`](docs/screenshots/) — README 截图（实际运行画面）
 - [`LICENSE`](LICENSE) — MIT 许可证
-- [Releases](../../releases) — 打包好的 Windows 安装版（`推闸吧_6.1.0_x64-setup.exe`）与绿色便携版（`推闸吧-6.1.0-便携版-win64.zip`）；本地构建产物在 `release/`（不入库）
+- [Releases](../../releases) — 打包好的 Windows 安装版（`Tuizha_6.1.0_x64-setup.exe`）与绿色便携版（`Tuizha-6.1.0-portable-win64.zip`）及 SHA-256 校验值；本地构建产物在 `release/`（不入库）
 - [`README.md`](README.md) — 本文件
 - [`.gitignore`](.gitignore) — 忽略 `node_modules/`、`dist/`、`release/`、`src-tauri/target/` 等
 
