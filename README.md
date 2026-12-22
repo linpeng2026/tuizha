@@ -1,6 +1,7 @@
 # 推闸吧 · 电工接线模拟器
 
 [![Version](https://img.shields.io/badge/version-6.1.0-orange.svg)](../../releases)
+[![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f.svg)](https://linpeng2026.github.io/tuizha/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Frontend](https://img.shields.io/badge/frontend-single%20HTML%20%C2%B7%20zero%20deps-2ea44f.svg)](index.html)
 [![Desktop](https://img.shields.io/badge/desktop-Tauri%20v2%20%C2%B7%20Windows-5c6ac4.svg)](#桌面版windows-exe--tauri-v2--rust)
@@ -8,7 +9,7 @@
 
 一个**会真算电流**的接线模拟器。接完线推闸，它真的解电路方程，算出短路电流、漏电量、线路温升、三相不平衡度。
 
-- **零门槛打开**：直接双击 [`index.html`](index.html)（纯前端单文件，无依赖、不联网）；也可以下载 Windows 桌面版安装包 / 绿色便携版，见 [Releases](../../releases) 与文末「桌面版（Windows exe · Tauri v2 + Rust）」。
+- **零门槛打开**：在线试玩 <https://linpeng2026.github.io/tuizha/>（GitHub Pages）；或直接双击 [`index.html`](index.html)（纯前端单文件，无依赖、不联网）；也可以下载 Windows 桌面版安装包 / 绿色便携版，见 [Releases](../../releases) 与文末「桌面版（Windows exe · Tauri v2 + Rust）」。
 - **当前版本**：v6.1 Pro —— 前端单文件 + Tauri v2 桌面壳；默认空白画布 · 16 个示例场景 · 111 项元件 · 4 种手持仪表 · 8 章 26 课成长学院 · 7 套主题。
 
 > **v6.1 Pro 新特性（第一波）：原理图双视图 + 框选复制粘贴 + 仿真示波器/时间线回放 + 问师傅诊断 + 出题器**
